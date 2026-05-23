@@ -1,0 +1,50 @@
+# Temp and cache files
+*.tmp
+*.cache
+*.bak
+*.log
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# KiCad auto-generated (safe to exclude)
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+
+# Archives (source files are already present)
+*.zip
+*.7z
+*.tar.gz
+
+# Video files (too large for GitHub)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# DO NOT IGNORE:
+# *.kicad_pro, *.kicad_sch, *.kicad_pcb — always track
+# gerber/, production/ — always track
+# libraries/ — always track (project-specific footprints)
+# 3d models/ — always track
+# docs/ — always track
+# images/ — always track

@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [PCB_Project_esphome.PrjPcb]
+   Generated File[esp home1.TXT]
+   Generated File[esp home1.DRL]
+   Generated File[esp home1.LDP]
+   Generated File[esp home1.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 12:36:53 AM On 8/3/2023

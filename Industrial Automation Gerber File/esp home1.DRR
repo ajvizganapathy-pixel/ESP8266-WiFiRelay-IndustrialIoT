@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: esp home1.PcbDoc   8/3/2023  12:36:53 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : esp home1.TXT
+EIA File   : esp home1.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.305mm (12mil)                                           Round             136       PTH        533.13mm (20.99inch)
+T2      0.7mm (28mil)                                             Round             2         PTH        2.50mm (0.10inch)
+T3      0.75mm (30mil)                                            Round             2         PTH        2.00mm (0.08inch)
+T4      0.8mm (31mil)                                             Round             32        PTH        266.69mm (10.50inch)
+T5      0.9mm (35mil)                                             Round             14        PTH        72.47mm (2.85inch)
+T6      1mm (39mil)                                               Round             24        PTH        217.27mm (8.55inch)
+T7      1.3mm (51mil)                                             Round             14        PTH        223.19mm (8.79inch)
+T8      1.34mm (53mil)                                            Round             4         PTH        54.93mm (2.16inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              228
+
+Total Processing Time (hh:mm:ss) : 00:00:00
